@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6f0053/T/v1
+canonical_location: https://kanripo.org/bkk/KR6f0053/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6f0053_001-T.yaml, hash: 'sha256:a609d8b1f37770a36306106f898c76dffb53f92bf36c445b71046165975194c9'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6f0053_001-T.markers.yaml, hash: 'sha256:b5694da4e3aed9be3b9af2c2d138161b6d303a8a53cfdf715f56e9c846f2776a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 26329
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6f0053_T_001-0001a03.h.1
+    span:
+    - body
+    - 0
+    - 26329
+  label: 勝鬘經義疏
+  type: section
+  level: 2
+metadata:
+  title: 勝鬘經義疏
+  identifiers:
+    krp: KR6f0053
+    canon: T
+    vol: '56'
+    'no': '2185'
+  tags:
+    kr-categories: KR6f
+  source:
+    repository: tls-texts
+    path: data/tls/KR6f0053.xml
+  edition:
+    short: T
+hash: sha256:7283b513f54a24aeb9dcf7cd7e0ea2bcf98ef136c3adc7c743ca9d2fcb340323
